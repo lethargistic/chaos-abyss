@@ -9,11 +9,16 @@
 
     const copyblurbs = [
         // evil
+        // man i need more of these
         `© {year} Lethargistic. You thought you could copy? How adorable.`,
         '© {year} Lethargistic. This isn’t copyright. This is dominion.',
         '© {year} Lethargistic. You may view, but you will not possess.',
         '© {year} Lethargistic. What you call “content” is my empire.',
         '© {year} Lethargistic. You copied? Fool. Now I copy you.',
+        `© {year} Lethargistic. Stolen. Adorable.`, // i am trying to larp these off Priscilla from Re:zero tho im bad at it lol
+        `© {year} Lethargistic. I have outlived empires. I will outlive your little theft too.`,
+        `© {year} Lethargistic. Did you just- oh. Oh you poor thing.`,
+        `© {year} Lethargistic. This is mine. Your clipboard does not change that.`,
 
         // not evil
         '© {year} Lethargistic. All rights reserved.',
@@ -99,6 +104,7 @@
         '© {year} Lethargistic. I didn’t inherit the rights. I conquered them.',
         '© {year} Lethargistic. These rights kneel to no one. Except me.',
         '© {year} Lethargistic. The rights are in your walls. But not those walls, the other ones.',
+        `© {year} Lethargistic. My Precious rights. Yes, my Precious.`,
     ];
 
     const rareCopyblurbs = [
